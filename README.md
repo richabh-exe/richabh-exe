@@ -113,18 +113,17 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ________________________________
-/ Deleted code is debugged code. \
-\   — Jeff Sickel                /
- --------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ _________________________________________
+/ To iterate is human, to recurse divine. \
+\   — L. Peter Deutsch                    /
+ -----------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-11-29</sub>
+<sub>rotates daily · last run 2026-11-30</sub>
 <!-- FORTUNE:END -->
 
 <br/>
