@@ -113,17 +113,21 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- _________________________________________
-/ To iterate is human, to recurse divine. \
-\   — L. Peter Deutsch                    /
- -----------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
+ ______________________________________________
+/ It always takes longer than you expect, even \
+| when you take into account Hofstadter's Law. |
+\   — Douglas Hofstadter                       /
+ ----------------------------------------------
+        \
+         \   .--.
+            |o_o |
+            |:_/ |
+           //   \ \
+          (|     | )
+         /'\_   _/`\
+         \___)=(___/
 ```
-<sub>rotates daily · last run 2026-11-30</sub>
+<sub>rotates daily · last run 2026-12-01</sub>
 <!-- FORTUNE:END -->
 
 <br/>
