@@ -113,21 +113,20 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ______________________________________________
-/ It always takes longer than you expect, even \
-| when you take into account Hofstadter's Law. |
-\   — Douglas Hofstadter                       /
- ----------------------------------------------
+ ___________________________________________
+/ Walking on water and developing software  \
+| from a specification are easy if both are |
+| frozen.                                   |
+\   — Edward V. Berard                      /
+ -------------------------------------------
         \
-         \   .--.
-            |o_o |
-            |:_/ |
-           //   \ \
-          (|     | )
-         /'\_   _/`\
-         \___)=(___/
+         \    .-[ ]-.
+             | o   o |
+             |  ___  |
+             '-------'
+              /|   |\
 ```
-<sub>rotates daily · last run 2026-12-01</sub>
+<sub>rotates daily · last run 2026-12-02</sub>
 <!-- FORTUNE:END -->
 
 <br/>
