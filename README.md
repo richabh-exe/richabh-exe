@@ -113,18 +113,20 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ______________________________________________
-/ A user interface is like a joke. If you have \
-| to explain it, it's not that good.           |
-\   — Martin LeBlanc                           /
- ----------------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
+ _____________________________________________
+/ Have you tried turning it off and on again? \
+\   — The IT Crowd                            /
+ ---------------------------------------------
+        \
+         \   .--.
+            |o_o |
+            |:_/ |
+           //   \ \
+          (|     | )
+         /'\_   _/`\
+         \___)=(___/
 ```
-<sub>rotates daily · last run 2026-12-03</sub>
+<sub>rotates daily · last run 2026-12-04</sub>
 <!-- FORTUNE:END -->
 
 <br/>
