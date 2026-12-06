@@ -113,18 +113,17 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- _________________________________
-/ There's no place like 127.0.0.1 \
-\   — every sysadmin, ever        /
- ---------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ ___________________________
+/ It works on my machine.   \
+\   — every developer, ever /
+ ---------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-05</sub>
+<sub>rotates daily · last run 2026-12-06</sub>
 <!-- FORTUNE:END -->
 
 <br/>
