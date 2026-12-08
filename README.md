@@ -114,20 +114,18 @@ export default richabh; // 🚀
 <!-- FORTUNE:START -->
 ```text
  _______________________________________
-/ Weeks of coding can save you hours of \
-| planning.                             |
-\   — unknown, but painfully true       /
+/ A prompt is just a function signature \
+| written in English.                   |
+\   — a tinkerer's notebook             /
  ---------------------------------------
         \
-         \   .--.
-            |o_o |
-            |:_/ |
-           //   \ \
-          (|     | )
-         /'\_   _/`\
-         \___)=(___/
+         \    .-[ ]-.
+             | o   o |
+             |  ___  |
+             '-------'
+              /|   |\
 ```
-<sub>rotates daily · last run 2026-12-07</sub>
+<sub>rotates daily · last run 2026-12-08</sub>
 <!-- FORTUNE:END -->
 
 <br/>
