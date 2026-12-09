@@ -113,19 +113,17 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- _______________________________________
-/ A prompt is just a function signature \
-| written in English.                   |
-\   — a tinkerer's notebook             /
- ---------------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ _____________________________________
+/ Pixels are cheap. Attention is not. \
+\   — a tinkerer's notebook           /
+ -------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-08</sub>
+<sub>rotates daily · last run 2026-12-09</sub>
 <!-- FORTUNE:END -->
 
 <br/>
