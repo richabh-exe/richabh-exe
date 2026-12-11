@@ -113,21 +113,19 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- __________________________________________
-/ Ship it, then make it pretty. Or make it \
-| pretty, then ship it. Just ship it.      |
-\   — a tinkerer's notebook                /
- ------------------------------------------
+ ______________________________________________
+/ The agent did exactly what I asked. That was \
+| the bug.                                     |
+\   — a tinkerer's notebook                    /
+ ----------------------------------------------
         \
-         \   .--.
-            |o_o |
-            |:_/ |
-           //   \ \
-          (|     | )
-         /'\_   _/`\
-         \___)=(___/
+         \    .-[ ]-.
+             | o   o |
+             |  ___  |
+             '-------'
+              /|   |\
 ```
-<sub>rotates daily · last run 2026-12-10</sub>
+<sub>rotates daily · last run 2026-12-11</sub>
 <!-- FORTUNE:END -->
 
 <br/>
