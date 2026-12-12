@@ -113,19 +113,17 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ______________________________________________
-/ The agent did exactly what I asked. That was \
-| the bug.                                     |
-\   — a tinkerer's notebook                    /
- ----------------------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ _________________________________
+/ // TODO: write a better fortune \
+\   — git blame says: me          /
+ ---------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-11</sub>
+<sub>rotates daily · last run 2026-12-12</sub>
 <!-- FORTUNE:END -->
 
 <br/>
