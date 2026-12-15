@@ -113,18 +113,19 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- __________________________________
-/ Talk is cheap. Show me the code. \
-\   — Linus Torvalds               /
- ----------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ ______________________________________________
+/ Programs must be written for people to read, \
+| and only incidentally for machines to        |
+| execute.                                     |
+\   — Harold Abelson                           /
+ ----------------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-14</sub>
+<sub>rotates daily · last run 2026-12-15</sub>
 <!-- FORTUNE:END -->
 
 <br/>
