@@ -113,19 +113,20 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ______________________________________________
-/ Programs must be written for people to read, \
-| and only incidentally for machines to        |
-| execute.                                     |
-\   — Harold Abelson                           /
- ----------------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
+ _____________________________________________
+/ Simplicity is prerequisite for reliability. \
+\   — Edsger W. Dijkstra                      /
+ ---------------------------------------------
+        \
+         \   .--.
+            |o_o |
+            |:_/ |
+           //   \ \
+          (|     | )
+         /'\_   _/`\
+         \___)=(___/
 ```
-<sub>rotates daily · last run 2026-12-15</sub>
+<sub>rotates daily · last run 2026-12-16</sub>
 <!-- FORTUNE:END -->
 
 <br/>
