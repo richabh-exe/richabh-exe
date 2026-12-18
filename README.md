@@ -113,19 +113,18 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ___________________________________________
-/ Premature optimization is the root of all \
-| evil.                                     |
-\   — Donald Knuth                          /
- -------------------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ _________________________________________
+/ Any sufficiently advanced technology is \
+| indistinguishable from magic.           |
+\   — Arthur C. Clarke                    /
+ -----------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-17</sub>
+<sub>rotates daily · last run 2026-12-18</sub>
 <!-- FORTUNE:END -->
 
 <br/>
