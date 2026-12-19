@@ -113,18 +113,20 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- _________________________________________
-/ Any sufficiently advanced technology is \
-| indistinguishable from magic.           |
-\   — Arthur C. Clarke                    /
- -----------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
+ ____________________________________________
+/ Make it work, make it right, make it fast. \
+\   — Kent Beck                              /
+ --------------------------------------------
+        \
+         \   .--.
+            |o_o |
+            |:_/ |
+           //   \ \
+          (|     | )
+         /'\_   _/`\
+         \___)=(___/
 ```
-<sub>rotates daily · last run 2026-12-18</sub>
+<sub>rotates daily · last run 2026-12-19</sub>
 <!-- FORTUNE:END -->
 
 <br/>
