@@ -113,20 +113,19 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ____________________________________________
-/ Make it work, make it right, make it fast. \
-\   — Kent Beck                              /
- --------------------------------------------
+ __________________________________________
+/ The best way to predict the future is to \
+| invent it.                               |
+\   — Alan Kay                             /
+ ------------------------------------------
         \
-         \   .--.
-            |o_o |
-            |:_/ |
-           //   \ \
-          (|     | )
-         /'\_   _/`\
-         \___)=(___/
+         \    .-[ ]-.
+             | o   o |
+             |  ___  |
+             '-------'
+              /|   |\
 ```
-<sub>rotates daily · last run 2026-12-19</sub>
+<sub>rotates daily · last run 2026-12-20</sub>
 <!-- FORTUNE:END -->
 
 <br/>
