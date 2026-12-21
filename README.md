@@ -113,19 +113,18 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- __________________________________________
-/ The best way to predict the future is to \
-| invent it.                               |
-\   — Alan Kay                             /
- ------------------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ ___________________________________________
+/ Debugging is twice as hard as writing the \
+| code in the first place.                  |
+\   — Brian Kernighan                       /
+ -------------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-20</sub>
+<sub>rotates daily · last run 2026-12-21</sub>
 <!-- FORTUNE:END -->
 
 <br/>
