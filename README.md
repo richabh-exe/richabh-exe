@@ -113,18 +113,20 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ___________________________________________
-/ Debugging is twice as hard as writing the \
-| code in the first place.                  |
-\   — Brian Kernighan                       /
- -------------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
+ ______________________________________________
+/ Good design is as little design as possible. \
+\   — Dieter Rams                              /
+ ----------------------------------------------
+        \
+         \   .--.
+            |o_o |
+            |:_/ |
+           //   \ \
+          (|     | )
+         /'\_   _/`\
+         \___)=(___/
 ```
-<sub>rotates daily · last run 2026-12-21</sub>
+<sub>rotates daily · last run 2026-12-22</sub>
 <!-- FORTUNE:END -->
 
 <br/>
