@@ -113,19 +113,18 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ___________________________________________
-/ Design is not just what it looks like and \
-| feels like. Design is how it works.       |
-\   — Steve Jobs                            /
- -------------------------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ ______________________________________________
+/ The function of good software is to make the \
+| complex appear to be simple.                 |
+\   — Grady Booch                              /
+ ----------------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2026-12-23</sub>
+<sub>rotates daily · last run 2026-12-24</sub>
 <!-- FORTUNE:END -->
 
 <br/>
