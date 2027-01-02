@@ -113,18 +113,18 @@ export default richabh; // 🚀
 
 <!-- FORTUNE:START -->
 ```text
- ___________________________
-/ It works on my machine.   \
-\   — every developer, ever /
- ---------------------------
-        \
-         \    .-[ ]-.
-             | o   o |
-             |  ___  |
-             '-------'
-              /|   |\
+ _______________________________________
+/ Weeks of coding can save you hours of \
+| planning.                             |
+\   — unknown, but painfully true       /
+ ---------------------------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
 ```
-<sub>rotates daily · last run 2027-01-01</sub>
+<sub>rotates daily · last run 2027-01-02</sub>
 <!-- FORTUNE:END -->
 
 <br/>
